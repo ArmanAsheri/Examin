@@ -14,6 +14,17 @@ Built with **Python**, **SQLite** and **CustomTkinter**.
 - **Objections:** a student can object to an exam with one click; the admin is warned when more than 50% of participants object.
 - Light and dark themes, database backup, and an About page.
 
+## Screenshots
+
+### Login
+![Examin login screen](assets/screenshots/login.png)
+
+### Teacher Panel
+![Examin teacher panel](assets/screenshots/teacher-panel.png)
+
+### Student Panel
+![Examin student panel](assets/screenshots/student-panel.png)
+
 ## Run it
 
 1. Install Python 3.9 or newer (on Windows tick **Add Python to PATH**).
