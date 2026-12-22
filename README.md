@@ -34,6 +34,7 @@ Built with **Python**, **SQLite** and **CustomTkinter**.
 ## First login
 
 - **Admin:** username `admin`, password `admin1234` (change it in **Settings** after the first login).
+> **Demo only:** This default credential is intended for local testing with fictional data. Do not use it in a real deployment.
 - **Student:** the admin registers the student under **Students**; the student then opens the login page, chooses **Activate student account** and sets a password.
 
 ## Suggested workflow for the admin
