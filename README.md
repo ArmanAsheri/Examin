@@ -75,3 +75,8 @@ Created by Arman Asheri and Amireza Teymouri.
 Contact: armanasheri@gmail.com, amirreza.viii@gmail.com
 
 
+## Copyright
+
+© 2026 Arman Asheri and Amirreza Teymouri. All rights reserved.
+This project is publicly available for viewing and downloading for educational and portfolio purposes only.
+Copying, modifying, redistributing, or using this project's source code without prior written permission from the authors is not permitted.
